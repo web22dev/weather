@@ -1,0 +1,7 @@
+{
+  "name": "SkyCast 2026 - Real-time Weather",
+  "description": "A futuristic weather application using Open-Meteo API with real-time tracking, hourly charts, and 7-day forecasts.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
